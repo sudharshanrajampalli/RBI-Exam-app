@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "RBI Revise",
+    "slug": "rbi-revise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.rbirevise"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#082424",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.yourname.rbirevise",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_CONTACTS",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "RBI Revise",
+      "themeColor": "#082424",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#d9a92b"
+        }
+      ]
+    ],
+    "scheme": "rbirevise",
+    "backgroundColor": "#082424",
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
